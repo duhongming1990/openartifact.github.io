@@ -161,6 +161,7 @@ const groups: { text: string; dir: string; open?: boolean; items: Entry[] }[] = 
     items: [
       ['From Nexus / Artifactory', 'migration/nexus-artifactory'],
       ['From an older OpenArtifact', 'migration/openartifact'],
+      ['From Harbor', 'migration/harbor'],
     ],
   },
   {
